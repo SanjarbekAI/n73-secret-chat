@@ -1,6 +1,7 @@
 from typing import Callable
 
 from auth import registration
+from chat import function
 from utils import menus
 
 
@@ -36,11 +37,11 @@ def show_main_menu() -> Callable:
     print(menus.main_menu)
     option = input("Enter your option: ")
     if option == "1":
-        pass
+        function.create_new_group()
     elif option == "2":
-        pass
+        function.show_my_groups()
     elif option == "3":
-        pass
+        function.join_group()
     elif option == "4":
         print("Goodbye")
         return show_auth_menu()

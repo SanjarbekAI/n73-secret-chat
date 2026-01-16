@@ -10,7 +10,7 @@ auth_menu = """
 
 main_menu = """
 1. Create new group
-2. Join chat by password
-3. My Groups
+2. My Groups
+3. Join chat by password 
 4. Logout
 """

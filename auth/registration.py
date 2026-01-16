@@ -1,5 +1,7 @@
 from core.db_settings import execute_query
 
+active_user = None
+
 
 def register() -> bool:
     """
@@ -33,6 +35,9 @@ def login() -> bool:
     query: str = "SELECT * FROM users WHERE username=%s AND password=%s"
     params: tuple[str, str] = (username, password,)
 
-    if execute_query(query=query, params=params, fetch="one"):
+    user_in = execute_query(query=query, params=params, fetch="one")
+    if user_in:
+        global active_user
+        active_user: dict = dict(user_in)
         return True
     return False
