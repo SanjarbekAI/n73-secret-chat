@@ -9,10 +9,15 @@ def register() -> bool:
     :return: True if success else False
     """
     username: str = input("Username: ")
+    # check email if exists or not
+    query: str = "SELECT * FROM users WHERE username=%s"
+    params: tuple[str] = (username,)
+    if execute_query(query=query, params=params):
+        print("Username already exists!")
+        return register()
+
     password: str = input("Password: ")
 
-    # check email if exists or not
-    # ask password twice
     query: str = "INSERT INTO users (username, password) VALUES (%s, %s)"
     params: tuple[str, str] = (username, password,)
 
@@ -26,7 +31,7 @@ def register() -> bool:
 
 def login() -> bool:
     """
-    Login by email
+    Login by username and password
     :return: True if success else False
     """
     username: str = input("Username: ")

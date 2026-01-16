@@ -14,3 +14,10 @@ main_menu = """
 3. Join chat by password 
 4. Logout
 """
+
+message_menu = """
+1. Send message
+2. Back
+
+Press space to update
+"""
