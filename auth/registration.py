@@ -10,11 +10,11 @@ def register() -> bool:
     """
     username: str = input("Username: ")
     # check email if exists or not
-    query: str = "SELECT * FROM users WHERE username=%s"
-    params: tuple[str] = (username,)
-    if execute_query(query=query, params=params):
-        print("Username already exists!")
-        return register()
+    # query: str = "SELECT * FROM users WHERE username=%s"
+    # params: tuple[str] = (username,)
+    # if execute_query(query=query, params=params):
+    #     print("Username already exists!")
+    #     return register()
 
     password: str = input("Password: ")
 
