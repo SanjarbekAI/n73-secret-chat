@@ -15,7 +15,7 @@ def register() -> bool:
     params: tuple[str, str] = (username, password,)
 
     if execute_query(query=query, params=params):
-        print("Successfull, you can login now")
+        print("Successfully done, you can login now")
         return True
     else:
         print("Something went wrong, try again later")

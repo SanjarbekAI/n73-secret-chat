@@ -37,6 +37,15 @@ def show_main_menu() -> Callable:
     option = input("Enter your option: ")
     if option == "1":
         pass
+    elif option == "2":
+        pass
+    elif option == "3":
+        pass
+    elif option == "4":
+        print("Goodbye")
+        return show_auth_menu()
+    else:
+        print("Invalid option!")
 
     return show_auth_menu()
 

@@ -9,25 +9,8 @@ auth_menu = """
 """
 
 main_menu = """
-1. Show all tweets
-2. Show my tweets
-3. Liked tweets
-4. Add new tweet
+1. Create new group
+2. Join chat by password
+3. My Groups
+4. Logout
 """
-
-all_tweets_menu = """
-0. Back
-1. Next
-2. Prev
-3. Like the tweet by id
-4. Unlike the tweet by id
-5. Order by likes
-"""
-
-my_tweet_menu = """
-1. Delete my tweet by id
-2. Show liked users
-3. Back
-"""
-
-
