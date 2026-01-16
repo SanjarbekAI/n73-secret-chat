@@ -1,6 +1,6 @@
 from core.db_settings import execute_query
 
-active_user = None
+active_user = dict()
 
 
 def register() -> bool:
@@ -38,6 +38,6 @@ def login() -> bool:
     user_in = execute_query(query=query, params=params, fetch="one")
     if user_in:
         global active_user
-        active_user: dict = dict(user_in)
+        active_user = user_in
         return True
     return False
